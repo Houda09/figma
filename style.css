@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #f5f0ff; 
+}
+
+
+.navbar-nav{
+    gap: 40px;
+}
+
+#nav ul li a{
+    color: #b798fd; 
+    margin-bottom: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+#nav ul li a:hover{
+    color: #cbb3ff; 
+}
+
+form button{
+    margin: 10px;
+    border-radius: 10px;
+    color: #6a0dad;
+    border: 1px solid #6a0dad;
+    padding: 6px 15px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+form button:hover{
+    background-color: #ede4ff;
+}
+
+form .diff{
+    border: none;
+    color: white;
+    background-color: #7b2cbf; 
+}
+
+form .diff:hover{
+    background-color: #5a189a;
+}
+
+
+#intro {
+  display: flex;
+  align-items: center;  
+  gap: 80px;         
+  padding: 30px;
+}
+
+.description {
+    margin-left: 60px;
+    max-width: 500px;
+}
+
+.description h1{
+    margin-bottom: 20px;
+    color: #4b2e83; 
+}
+
+.description p{
+    color: #5f4b8b; 
+}
+
+#intro button{
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: none;
+    background-color: #7b2cbf;
+}
+
+#intro img{
+    width: 360px;
+}
+
+#intro button i{
+    color: #7b2cbf;
+}
+
+#intro  .see{
+    background-color: white;
+}
+
